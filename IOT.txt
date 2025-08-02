@@ -1,0 +1,15 @@
+keypad - 2 to 9
+LCD 4 wire 2 wire goes to A5(purple),A4(Blue) and two wire goes to {Breadboard
+relay 3 pins { gnd-> aurdino gnd(beside 2nd gnd)) 
+servomotor ( orange wire will be connected  aurdino 10 )
+
+
+5V in aurdino is main voltage and connected in bread board
+{ relay vcc is connected ntext 5v, green wire of lcd will be connected main voltage in bradboard,red wire of servo will be connected to the 5 v on breadboard(main voltage)}
+
+aurdino gnd(beside vin gnd) -> will connected to beside 5v on breadboard{
+	lcd(gnd yellow wire) will be connected to brad board gnd )
+	servo motor (gnd brown color )-> connected to bread board gnd)}
+
+relay vin is connected to aurdino 11
+
